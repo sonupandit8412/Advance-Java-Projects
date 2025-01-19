@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calclutor</title>
+ <link ref=icon href="E:\icon.png"/>
+</head>
+<body bgcolor=yellow text=black>
+<colspan><h1><center>Arithmetic Calclutor</center></h1></colspan>
+<table border=10px><tr><td>
+   <h2><u>Arithmetic Application</u></h2>
+   <form action=arithmetic.jsp>
+        First Number  &nbsp;&nbsp;&nbsp;<input type=text name=first><br>
+        Second Number<input type=text name=second><br>
+        <img src=E:\icon.png/>
+   <input type=submit name=operation value=addition>
+   <input type=submit name=operation value=substrection>
+   <input type=submit name=operation value=multiplication>
+   <input type=submit name=operation value=division>
+</form>   
+</td><td>
+   <h2><u>Find area and Perameter</u></h2>
+   <form action=arithmetic.jsp>
+        Length <input type=text name=first><br>
+        Width &nbsp;&nbsp;<input type=text name=second><br>
+   <input type=submit name=operation value=Rectangle>
+   <input type=submit name=operation value=Square>
+   
+</form>   
+</td><td>
+
+
+   <h2><u>Find area and Perameter of triangle</u></h2>
+   <form action=arithmetic.jsp>
+        b <input type=text name=first><br>
+        h <input type=text name=second><br>
+        l &nbsp;<input type=text name=third>
+        
+   <input type=submit name=operation value=Triangle> 
+</form>   
+</td><td>
+
+   <h2><u>Find area and circumference of circle</u></h2>
+   <form action=arithmetic.jsp>
+        Radius <input type=text name=first>
+       
+   <input type=submit name=operation value=Circle>
+</form>   
+</td><td>
+
+
+   <h2><u>Area and volume of cube and cuboide</u></h2>
+   <form action=arithmetic.jsp>
+        Length <input type=text name=length><br>
+        Width &nbsp; <input type=text name=width><br>
+        Hight  &nbsp;&nbsp;<input type=text name=hight><br>
+   <input type=submit name=operation value=cube>
+   <input type=submit name=operation value=cuboid>
+</form>   
+</td><tr><td>
+  <h2 ><u>Find area and volume of Cylinder,Cone,Sphere</u></h2>
+   <form action=arithmetic.jsp>
+        r <input type=text name=first><br>
+        h <input type=text name=second><br>
+        
+        
+   <input type=submit name=operation value=viewAll> 
+</form>  
+</td><td>
+
+
+
+
+
+
+
+
+
+
+     <div style="text-align:center;">
+	 <h3>Arithemetic calclutor</h3>
+	 <input type="text" id="tb1" placeholder="Firs tNumber"/><br>
+	 <input type="text" id="tb2" placeholder="Second Number"><br>
+	 <input type="text" id="tb3" readonly><br>
+
+	 <button onclick="tb3.value=parseInt(tb1.value)+parseInt(tb2.value)">+</button>
+	 <button onclick="tb3.value=tb1.value-tb2.value">-</button>
+	 <button onclick="tb3.value=tb1.value*tb2.value">*</button>
+	 <button onclick="tb3.value=tb1.value/tb2.value">/</button>
+	 <button onclick="tb3.value=tb1.value%tb2.value">%</button>
+	 <button onclick="tb3.value=tb1.value**tb2.value">^</button>
+     </div>
+     
+</td><td>     
+     <body>
+      <div>
+		<h2>Simple Interest Calclutor</h2>
+		<form autocomplete="off">
+		<label>Principle Amount</label><br>
+		<input type="text" id="pmt"/><span>&#8377;</span><br>
+		<label>Time</label><br>
+		<input type="text" id="time"/><span>year</span><br>
+		<label>Rate of intrest</label>
+		<input type="text" id="roi"/><span>%</span><br>
+        <input type="button" value="calclute" onclick="compute()"/>&nbsp;&nbsp;
+		<input type="reset" /><br><br>
+		<output id="result"></output>
+		</form>
+      </div>
+	    <script>
+			function compute(){
+				let p,t,r,si;
+				//data calcluting from UI
+				p=pmt.value;
+				t=time.value;
+				r=roi.value;
+
+				si=p*t*r/100;
+				result.value=`interest Amount is : `+si;
+			}
+	    </script>
+     
+ </body></td><td>    
+     <table  align="center" style="background:#66ffff;">
+		<caption> <h3>Marks Report</h3> </caption>
+		<tr>
+			<td> <label>RollNo</label> </td>
+			<td> <input type="text" id="rno" name="rno"/> </td>
+		</tr>
+		<tr>
+			<td> <label>Name</label> </td>
+			<td> <input type="text" id="sna" name="sna"/> </td>
+		</tr>
+		<tr>
+			<td colspan="2"> <label>Marks in</label> </td>
+		</tr>
+		<tr>
+			<td> <label>HTML</label> </td>
+			<td> <input type="text" id="html" name="html"/> </td>
+		</tr>
+		<tr>
+			<td> <label>CSS</label> </td>
+			<td> <input type="text" id="css" name="css"/> </td>
+		</tr>
+		<tr>
+			<td> <label>JavaScript</label> </td>
+			<td> <input type="text" id="js" name="js"/> </td>
+		</tr>	
+		<tr>
+			<td> <label>BootStrap</label> </td>
+			<td> <input type="text" id="bs" name="bs"/> </td>
+		</tr>	
+		<tr>
+			<td colspan="2" align="center"> <button onclick="getResult()">get result</button> </td>
+		</tr>	
+		<tr>
+			<td colspan="2" align="center"> 
+					<output id="total"></output> <bR>
+					<output id="average"></output> <bR>
+					<output id="grade"></output>
+			</td>
+		</tr>	
+	</table>
+	<script>
+		function getResult()
+		{
+			let hm, cm, jm, bm, tot, avg, grd;	//local vars
+			//coll data from UI
+			hm = +html.value;
+			cm = +css.value;
+			jm = +js.value;
+			bm = +bs.value;
+			//calc
+			tot=hm+cm+jm+bm;
+			avg=tot/4;
+			//checking pass or fail
+			if(hm>39 && cm>39 && jm>39 && bm>39)		
+			{
+				//finding grade
+				if(avg>=90)
+					grd="A+";
+				else if(avg>=80)
+					grd="A";
+				else if(avg>=70)				
+					grd="B+";
+				else if(avg>=70)
+					grd="B";
+				else if(avg>=50)
+					grd="C";
+				else
+					grd="D";
+			}else {
+				grd="Fail";
+			}
+			//displaying results
+			total.value="Total Marks :"+tot;
+			average.value="Average :"+avg;
+			grade.value="Grade		:"+grd;		
+		} 
+	</script>
+     
+     
+     
+     
+
+</td></tr></tr></table>
+</body>
+</html>

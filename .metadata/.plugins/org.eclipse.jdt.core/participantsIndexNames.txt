@@ -1,0 +1,27 @@
+INDEX VERSION 1.131
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\100127685.index
+\JSPTL\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\535365761.index
+\JSPIncludeAction\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2570390839.index
+\JSP Arithmetic\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2317869974.index
+\MVC\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3010222355.index
+\Arithmetic.html\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4189940964.index
+\JspIncludeAction\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1609777122.index
+\Arithmetic Calcluter Project\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\98508554.index
+\JSP using Applet\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\986862156.index
+\A-Student Portal Managment System\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2637940848.index
+\JSP useBean\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3495175511.index
+\JSP-EL\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\5136275.index
+\JSP IncludeAction\src\main\java
+C:\EclipsForJava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1613286339.index
+\JSP\src\main\java

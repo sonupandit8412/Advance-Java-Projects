@@ -1,0 +1,44 @@
+<web-app>
+<servlet>
+<servlet-name>RegServlet</servlet-name>
+<servlet-name>login.RegServlet</servlet-name>
+<servlet>
+<servlet-mapping>
+   <servlet-name>RegServlet</servlet-name>
+   <url-pattern>/reg</url-pattern>
+</servlet-mapping>
+<servlet>
+   <servlet-name>LoginServlet</servlet-name>
+   <servlet-pattern>login.LoginServlet</servlet-pattern>
+   <init-pattern>
+   <param-name>driver</param-name>
+   <param-value>oracle.jdbc.driver.OracleDriver</param-value>
+<init-param>
+<init-param>
+   <param-name>url</param-name>
+   <param-value>jdbc:oracle:thin:@localhost:1521:orcl</param-value>
+<init-param>
+<init-param>
+   <param-name>username</param-name>
+   <param-value>system</param-value>
+<init-paran>
+<init-paran>   
+   <param-name>password</param-name>
+   <param-value>tiger</param-value>
+<init-param>
+</init-param>
+</init-paran>
+</init-paran>
+</init-param>
+</init-param>
+</init-param>
+</init-param>
+</init-pattern>
+</servlet>
+</servlet>
+</servlet>
+</web-app>   
+
+
+
+      

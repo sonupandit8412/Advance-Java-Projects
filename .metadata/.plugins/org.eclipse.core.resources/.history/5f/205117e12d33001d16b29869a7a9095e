@@ -1,0 +1,33 @@
+package demo;
+
+import jakarta.servlet.GenericServlet;
+import jakarta.servlet.ServletConfig;
+import jakarta.servlet.ServletException;
+import jakarta.servlet.ServletRequest;
+import jakarta.servlet.ServletResponse;
+import jakarta.servlet.annotation.WebServlet;
+import java.io.IOException;
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class LoginServlet extends GenericServlet {
+	private static final long serialVersionUID = 1L;
+       
+   
+    public LoginServlet() {
+        super();
+    }
+    Connection con;
+	public void init(ServletConfig config) throws ServletException {
+		try {
+			Class.forName("oracle.jdbc.driver.OracleDriver");
+			con=DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:orcl","system","tiger");
+		}
+		catch(ClassNotFoundException | SQLException e) {
+			e.printStackTreace();
+		}
+	public void service(ServletRequest request, ServletResponse response) throws ServletException, IOException {
+		// TODO Auto-generated method stub
+	}
+
+}

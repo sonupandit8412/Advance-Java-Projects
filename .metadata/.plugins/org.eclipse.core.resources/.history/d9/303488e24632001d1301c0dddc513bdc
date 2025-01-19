@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body bgcolor=yello text=red>
+<center>
+<h1><u>Login Form</u></h1>
+<form method=post action=login>
+User Name<input type=text name=Uname><br>
+password<input type=text name=Pword><br><br>
+<input type=submit><input type=rest>
+</center>
+</form>
+</body>
+</html>

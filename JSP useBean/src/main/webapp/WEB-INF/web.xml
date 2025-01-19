@@ -1,0 +1,12 @@
+
+<web-app>
+   <servlet>
+   <servlet-name>demo</servlet-name>
+   <jsp-file>/test.jsp</jsp-file>
+   </servlet>
+   <servlet-mapping>
+     <servlet-name>demo</servlet-name>
+     <url-pattern>/abc</url-pattern>
+   </servlet-mapping>
+
+</web-app>

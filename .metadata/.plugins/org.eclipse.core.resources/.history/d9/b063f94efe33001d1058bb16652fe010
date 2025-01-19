@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body bgcolor=yello  text=red>
+<center>
+<h1>Welcome To Naresh Information And Teachnology</h1>
+<a href=login.html><u>login</u></a><br>
+<a href=reg.html>Registrection</a>
+</center>
+</body>
+</html>

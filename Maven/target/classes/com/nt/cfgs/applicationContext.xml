@@ -1,0 +1,24 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+
+	 <!--Spring bean cfg-->
+   <!--depedent class cfg= as spring bean-->
+   
+  <!--  <bean id="dt" class="java.util.Date"/>
+   targe class cfg as spring bean
+   <bean id="wmg" class="com.nt.beans.WishMassageGenrator">
+   <property name="date" ref="dt"/>
+   for setter injection
+    -->
+   
+   <bean id="st" class="com.nt.bean.Student">
+   <property name="sno" value="1000"/>
+   <property name="sname" value="raja"/>
+   <property name="sadd" value="hyd"/>
+   <property name="course" value="java"/>
+   <property name="avg" value="56.78"/>
+   </bean>
+
+</beans>

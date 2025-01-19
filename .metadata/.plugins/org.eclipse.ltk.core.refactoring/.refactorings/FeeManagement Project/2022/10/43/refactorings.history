@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;FeeManagement Project/FeeManagementBootstrap/src/com/javatpoint&apos; to &apos;com.nit.sk&apos;" description="Rename resource &apos;javatpoint&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="FeeManagementBootstrap/src/com/javatpoint" name="com.nit.sk" stamp="1666335953305" updateReferences="true"/>
+</session>

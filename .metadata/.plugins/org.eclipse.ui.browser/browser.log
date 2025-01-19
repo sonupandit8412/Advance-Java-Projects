@@ -1,0 +1,24 @@
+
+Sep 15, 2022 19:16:51.686 NEW SESSION
+Sep 15, 2022 19:16:51.686 [16888:6992:0915/191651.684:ERROR:native_process_launcher_win.cc(163)] COMSPEC is not set
+Sep 15, 2022 19:16:51.690 [16888:21956:0915/191651.690:ERROR:native_process_launcher_win.cc(163)] COMSPEC is not set
+Sep 15, 2022 19:16:51.699 [16888:6992:0915/191651.699:ERROR:native_process_launcher_win.cc(163)] COMSPEC is not set
+Sep 15, 2022 19:16:53.601 [16888:21932:0915/191653.601:ERROR:device_event_log_impl.cc(214)] [19:16:53.601] USB: usb_device_handle_win.cc:1048 Failed to read descriptor from node connection: A device attached to the system is not functioning. (0x1F)
+Sep 15, 2022 19:16:53.604 [16888:21932:0915/191653.603:ERROR:device_event_log_impl.cc(214)] [19:16:53.603] USB: usb_device_handle_win.cc:1048 Failed to read descriptor from node connection: A device attached to the system is not functioning. (0x1F)
+Sep 15, 2022 19:16:53.632 [16888:644:0915/191653.632:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+Sep 15, 2022 19:17:17.17 [16888:644:0915/191717.016:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+Sep 15, 2022 19:18:10.681 [16888:644:0915/191810.680:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+Sep 15, 2022 19:19:51.834 [16888:644:0915/191951.834:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+Sep 15, 2022 19:22:51.192 [16888:644:0915/192251.192:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+Sep 15, 2022 19:28:34.334 [16888:644:0915/192834.333:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+Sep 15, 2022 19:38:34.347 [16888:644:0915/193834.346:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+Sep 15, 2022 19:48:34.355 [16888:644:0915/194834.354:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+Sep 15, 2022 19:58:34.371 [16888:644:0915/195834.370:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106
+
+Sep 16, 2022 11:29:20.980 NEW SESSION
+Sep 16, 2022 11:29:20.980 [23360:22968:0916/112920.977:ERROR:native_process_launcher_win.cc(163)] COMSPEC is not set
+Sep 16, 2022 11:29:20.981 [23360:1968:0916/112920.977:ERROR:native_process_launcher_win.cc(163)] COMSPEC is not set
+Sep 16, 2022 11:29:20.985 [23360:1968:0916/112920.985:ERROR:native_process_launcher_win.cc(163)] COMSPEC is not set
+Sep 16, 2022 11:29:22.893 [23360:22936:0916/112922.892:ERROR:device_event_log_impl.cc(214)] [11:29:22.893] USB: usb_device_handle_win.cc:1048 Failed to read descriptor from node connection: A device attached to the system is not functioning. (0x1F)
+Sep 16, 2022 11:29:22.894 [23360:22936:0916/112922.893:ERROR:device_event_log_impl.cc(214)] [11:29:22.893] USB: usb_device_handle_win.cc:1048 Failed to read descriptor from node connection: A device attached to the system is not functioning. (0x1F)
+Sep 16, 2022 11:29:22.921 [23360:7496:0916/112922.920:ERROR:connection_factory_impl.cc(425)] Failed to connect to MCS endpoint with error -106

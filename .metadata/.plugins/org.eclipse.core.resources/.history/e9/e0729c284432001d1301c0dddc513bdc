@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body bgcolor=cyan text=blue>
+<center>
+<h1><u>Registration form</u></h1>
+<form method=post action=reg>
+First Name<input type=text name=Fname><br>
+Last Name <input type=text name=Lname><br>
+Password  <input type=password name=Pword><br><br>
+<input type=submit><input type=reset>
+</form>
+</body>
+</html>

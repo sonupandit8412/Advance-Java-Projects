@@ -1,0 +1,1 @@
+<% out.println("Welcome in JSP"); %>

@@ -1,0 +1,41 @@
+<quiz>
+<title>QUESTIONS</title>
+<questions>
+ <question>
+    <quizquestion>Java is</quizquestion>
+    <answer>Database</answer>
+    <answer>OPP language</answer>
+    <answer>Plateform Dependent</answer>
+    <answer>same as Java Script</answer>
+   <correct>2</correct> 
+   </question>
+   
+   <question>
+    <quizquestion>PM of india is</quizquestion>
+    <answer>Narendara Modi</answer>
+    <answer>Yogi Aditya Nath</answer>
+    <answer>Rahul gandhi</answer>
+    <answer>Amit Shah</answer>
+   <correct>1</correct> 
+   </question>
+   
+   <question>
+    <quizquestion>CM of up is</quizquestion>
+    <answer>Nitis kumar</answer>
+    <answer>Akhilesh yadav</answer>
+    <answer>Yogi Aditya nath</answer>
+    <answer>Mamta ban</answer>
+   <correct>3</correct> 
+   </question>
+   
+   <question>
+    <quizquestion>Oracle used to</quizquestion>
+    <answer>Store data in Databade</answer>
+    <answer>Application Create</answer>
+    <answer>Draw figure</answer>
+    <answer>Not used in market</answer>
+   <correct>1</correct> 
+   </question>
+   
+   </questions>
+   </quiz>
